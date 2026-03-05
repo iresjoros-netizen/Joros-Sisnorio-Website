@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+}
+
+/* header */
+
+header{
+text-align:center;
+padding:50px 20px;
+animation:fadeIn 1.5s ease;
+}
+
+header img{
+width:120px;
+border-radius:50%;
+border:4px solid white;
+margin-top:15px;
+}
+
+/* grid */
+
+.container{
+width:90%;
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px 0;
+}
+
+/* cards */
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(8px);
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.03);
+background:rgba(255,255,255,0.2);
+}
+
+h2{
+margin-bottom:10px;
+}
+
+p{
+line-height:1.6;
+font-size:14px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+opacity:0.7;
+}
+
+/* animation */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* mobile */
+
+@media(max-width:600px){
+
+header h1{
+font-size:24px;
+}
+
+header p{
+font-size:14px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Joros Ires T. Sisnorio</h1>
+<p>Student | Developer</p>
+<img src="./mypic.jpg">
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>About Me</h2>
+<p>
+Hello! I'm a student who enjoys creating websites and learning technology.
+</p>
+</div>
+
+<div class="card">
+<h2>Skills</h2>
+<p>
+HTML • CSS • JavaScript • Design
+</p>
+</div>
+
+<div class="card">
+<h2>Projects</h2>
+<p>
+Portfolio Website<br>
+School Projects
+</p>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+<p>
+Email: iresjoros@email.com<br>
+Instagram: @joros_ires
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 My Portfolio
+</footer>
+
+</body>
+</html>
